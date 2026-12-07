@@ -16,6 +16,8 @@
     "lknpd.nalog.ru": "213.24.64.181"
   },
   "DirectSites": [
+    "domain:korusconsulting.ru",
+    "domain:korusvpn.korusconsulting.ru",
     "domain:youtrack.korusconsulting.ru",
     "domain:korusconsulting.ktalk.ru",
     "domain:diongo.ru",
