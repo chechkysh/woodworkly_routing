@@ -10,12 +10,14 @@
   "DomesticDNSIP": "77.88.8.8",
   "Geoipurl": "https://cdn.jsdelivr.net/gh/hydraponique/roscomvpn-geoip/release/geoip.dat",
   "Geositeurl": "https://cdn.jsdelivr.net/gh/hydraponique/roscomvpn-geosite/release/geosite.dat",
-  "LastUpdated": "1794498961",
+  "LastUpdated": "1796644796",
   "DnsHosts": {
     "lkfl2.nalog.ru": "213.24.64.175",
     "lknpd.nalog.ru": "213.24.64.181"
   },
   "DirectSites": [
+    "domain:youtrack.korusconsulting.ru",
+    "domain:korusconsulting.ktalk.ru",
     "domain:diongo.ru",
     "domain:dion.vc",
     "domain:zoom.us",
@@ -59,7 +61,8 @@
   ],
   "DirectIp": [
     "geoip:private",
-    "geoip:direct"
+    "geoip:direct",
+    "10.82.0.223/32"
   ],
   "ProxySites": [],
   "ProxyIp": [],
